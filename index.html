@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>DATA OMPRENG CEO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <img src="logo.jpg" class="logo">
+      <h1>DATA OMPRENG CEO</h1>
+      <p>Catatan Armada Ompreng</p>
+    </header>
+
+    <form id="dataForm">
+      <input type="date" id="tanggal" required>
+
+      <input type="text" id="armada" placeholder="Armada (contoh: Armada 1)" required>
+      <input type="text" id="driver" placeholder="Driver" required>
+      <input type="text" id="helper" placeholder="Helper" required>
+
+      <input type="number" id="rit" placeholder="Rit ke-" required>
+      <input type="number" id="jumlah" placeholder="Jumlah Ompreng" required>
+
+      <textarea id="catatan" placeholder="Catatan (opsional)"></textarea>
+
+      <button type="submit">SIMPAN DATA</button>
+    </form>
+
+    <h2>Riwayat Data</h2>
+    <div id="listData"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
